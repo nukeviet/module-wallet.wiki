@@ -1,4 +1,4 @@
-1. Gọi thư viện xử lý của module wallet
+ 1. Gọi thư viện xử lý của module wallet
 
 ```php
 require_once NV_ROOTDIR . '/modules/wallet/wallet.class.php';
