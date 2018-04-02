@@ -7,7 +7,7 @@ $wallet = new nukeviet_wallet();
 
 2. Sau khi gọi ra thư viện xử lý, ta có thể thực hiện các chức năng thông qua biến `$wallet`:
 
-_Liệt kê các loại tiền tệ được phép sử dụng_
+**Liệt kê các loại tiền tệ được phép sử dụng**
 
 ```php
 $listMoney = $wallet->list_money('VND');
