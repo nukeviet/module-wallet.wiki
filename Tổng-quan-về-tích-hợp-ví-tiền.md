@@ -8,4 +8,4 @@ Tích hợp ví tiền vào các module là cách để các module có thể th
 
 ## Tiếp theo
 
-* [[ Hướng dẫn tích hợp | Tich-hop-huong-dan ]]
+* [[ Hướng dẫn tích hợp | Hướng-dẫn-tích-hợp ]]

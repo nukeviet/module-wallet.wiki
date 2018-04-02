@@ -2,11 +2,11 @@
 
 **Tích hợp ví tiền**
 
-* [[ Tổng quan | Tich-hop-tong-quan ]]
-* [[ Hướng dẫn | Tich-hop-huong-dan ]]
+* [[ Tổng quan | Tổng-quan-về-tích-hợp-ví-tiền ]]
+* [[ Hướng dẫn | Hướng-dẫn-tích-hợp ]]
 
 **Kết nối thanh toán**
 
-* [[ Tổng quan | pay-tong-quan ]]
-* [[ Hướng dẫn | pay-huong-dan ]]
+* [[ Tổng quan | Tổng-quan-về-kết-nối-thanh-toán ]]
+* [[ Hướng dẫn | Hướng-dẫn-kết-nối-thanh-toán ]]
 
