@@ -11,4 +11,5 @@
 * [[ Hướng dẫn | Hướng-dẫn-kết-nối-thanh-toán ]]
   * [[ Thực hiện thanh toán đơn hàng | Thực-hiện-thanh-toán-đơn-hàng ]]
   * [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
+* [[ Bảng trạng thái transaction status | Bảng-trạng-thái-transaction-status ]]
 
