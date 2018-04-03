@@ -34,3 +34,5 @@ Nếu thất bại thì lý do  thất bại lấy từ `$checkPayment['message'
 $checkPayment['data'][0] // Trạng thái thanh toán quy chuẩn của wallet
 $checkPayment['data'][1] // Thời gian thực hiện thanh toán
 ```
+
+Quy chuẩn về trạng thái thanh toán xem [[ Bảng trạng thái transaction status | Bảng-trạng-thái-transaction-status ]]
