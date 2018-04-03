@@ -79,15 +79,7 @@ $paid[1] => Thời điểm thực hiện thanh toán bên wallet
 
 Bên module kết nối căn cứ vào giá trị `$paid[0]` để cập nhật trạng thái đơn hàng và xử lý tiếp.
 
-Quy chuẩn của wallet về **Trạng thái thanh toán** như sau:
-
-```
-0 => Chưa thanh toán
-1 => Đang chờ xử lý
-2 => Đang bị tạm giữ
-3 => Thất bại
-4 => Thành công
-```
+Quy chuẩn của wallet về **Trạng thái thanh toán** xem [[ Bảng trạng thái transaction status | Bảng-trạng-thái-transaction-status ]]
 
 > Chú ý: Chỉ có duy nhất một trạng thái = 4 thì giao dịch thanh toán mới hoàn toàn thành công.
 
