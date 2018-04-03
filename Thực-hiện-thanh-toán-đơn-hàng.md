@@ -36,3 +36,59 @@ if ($payment_info['status'] !== 'SUCCESS') {
 // Chuyển hướng đến trang thanh toán bên wallet
 nv_redirect_location($payment_info['url']);
 ```
+
+2. Nhận thông tin thanh toán trả về từ wallet
+
+Wallet sẽ trả về theo phương thức get, thêm vào hai biến
+
+```php
+$worderid = $nv_Request->get_title('worderid', 'get', '');
+$wchecksum = $nv_Request->get_title('wchecksum', 'get', '');
+```
+
+URL nhận của module kết nối căn cứ vào hai biết đó để xác định là có dữ liệu trả về hay không. Trong đó:
+
+- `$worderid` là biến $order_id ở bước trên
+- `$wchecksum` là biến để kiểm tra tính toàn vẹn dữ liệu tránh trường hợp tự ý nhập url có biến `$worderid` và `$wchecksum` để giả mạo thanh toán.
+
+URL nhận cũng gọi ra thư viện wallet nếu chưa gọi:
+
+```php
+// Kiểm tra và báo lỗi nếu không cài module wallet
+if (!isset($site_mods['wallet']) or !file_exists(NV_ROOTDIR . '/modules/wallet/wallet.class.php')) {
+    trigger_error('There is no support payment tool', 256);
+}
+// Gọi và khởi tạo wallet Class
+require_once NV_ROOTDIR . '/modules/wallet/wallet.class.php';
+$wallet = new nukeviet_wallet();
+```
+
+Tiếp theo lấy ra thông tin thanh toán bằng lệnh:
+
+```php
+$paid = $wallet->getOrderPaid($module_name, $worderid, $wchecksum);
+```
+
+Nếu lỗi thì `$paid` sẽ là false, khi đó thông báo lỗi thanh toán. Lỗi này là lỗi do sai `$wchecksum` hoặc không tìm thấy `$worderid`.
+Nếu thành công (lấy thông tin thanh toán thành công) thì
+
+```
+$paid[0] => Trạng thái thanh toán quy chuẩn của wallet
+$paid[1] => Thời điểm thực hiện thanh toán bên wallet
+```
+
+Bên module kết nối căn cứ vào giá trị `$paid[0]` để cập nhật trạng thái đơn hàng và xử lý tiếp.
+
+Quy chuẩn của wallet về **Trạng thái thanh toán** như sau:
+
+```
+0 => Chưa thanh toán
+1 => Đang chờ xử lý
+2 => Đang bị tạm giữ
+3 => Thất bại
+4 => Thành công
+```
+
+> Chú ý: Chỉ có duy nhất một trạng thái = 4 thì giao dịch thanh toán mới hoàn toàn thành công.
+
+
