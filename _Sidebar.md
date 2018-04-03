@@ -9,6 +9,6 @@
 
 * [[ Tổng quan | Tổng-quan-về-kết-nối-thanh-toán ]]
 * [[ Hướng dẫn | Hướng-dẫn-kết-nối-thanh-toán ]]
-  1. [[ Thực hiện thanh toán đơn hàng | Thực-hiện-thanh-toán-đơn-hàng ]]
-  2. [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
+  * [[ Thực hiện thanh toán đơn hàng | Thực-hiện-thanh-toán-đơn-hàng ]]
+  * [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
 
