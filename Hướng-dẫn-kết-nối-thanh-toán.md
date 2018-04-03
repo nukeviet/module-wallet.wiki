@@ -5,5 +5,8 @@ require_once NV_ROOTDIR . '/modules/wallet/wallet.class.php';
 $wallet = new nukeviet_wallet();
 ```
 
-2. Sau khi gọi ra thư viện xử lý, ta có thể thực hiện các chức năng thông qua biến `$wallet`:
+2. Sau khi gọi ra thư viện xử lý, ta có thể thực hiện các chức năng thông qua biến `$wallet`
+
+* [[ Thực hiện thanh toán đơn hàng | Thực-hiện-thanh-toán-đơn-hàng ]]
+* [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
 
