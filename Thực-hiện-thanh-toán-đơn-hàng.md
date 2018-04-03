@@ -75,6 +75,7 @@ Nếu thành công (lấy thông tin thanh toán thành công) thì
 ```
 $paid[0] => Trạng thái thanh toán quy chuẩn của wallet
 $paid[1] => Thời điểm thực hiện thanh toán bên wallet
+$paid[2] => Mã giao dịch trên wallet
 ```
 
 Bên module kết nối căn cứ vào giá trị `$paid[0]` để cập nhật trạng thái đơn hàng và xử lý tiếp.
