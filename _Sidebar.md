@@ -13,3 +13,6 @@
   * [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
 * [[ Bảng trạng thái transaction status | Bảng-trạng-thái-transaction-status ]]
 
+**Dành cho nhà phát triển**
+
+* [[ Ghi chú phát triển | Ghi-chú-phát-triển ]]
