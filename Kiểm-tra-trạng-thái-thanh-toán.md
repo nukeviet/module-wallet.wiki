@@ -33,7 +33,7 @@ Nếu thất bại thì lý do  thất bại lấy từ `$checkPayment['message'
 ```php
 $checkPayment['data'][0] // Trạng thái thanh toán quy chuẩn của wallet
 $checkPayment['data'][1] // Thời gian thực hiện thanh toán
-$checkPayment['data'][1] // Mã giao dịch trên wallet
+$checkPayment['data'][2] // Mã giao dịch trên wallet
 ```
 
 Quy chuẩn về trạng thái thanh toán xem [[ Bảng trạng thái transaction status | Bảng-trạng-thái-transaction-status ]]
