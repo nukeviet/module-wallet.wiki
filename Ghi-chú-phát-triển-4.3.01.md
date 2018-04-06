@@ -1,3 +1,9 @@
+### Cập nhật phần tỷ giá
+
+```sql
+ALTER TABLE `nv4_wallet_exchange` CHANGE `exchange` `exchange_to` DOUBLE NOT NULL DEFAULT '1';
+```
+
 ### Lưu lại ID Transaction vào CSDL
 
 ```sql
