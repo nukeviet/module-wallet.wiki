@@ -2,6 +2,7 @@
 
 ```sql
 ALTER TABLE `nv4_wallet_exchange` CHANGE `exchange` `exchange_to` DOUBLE NOT NULL DEFAULT '1';
+ALTER TABLE `nv4_wallet_exchange` ADD `exchange_from` DOUBLE NOT NULL DEFAULT '1' AFTER `than_unit`;
 ```
 
 ### Lưu lại ID Transaction vào CSDL
