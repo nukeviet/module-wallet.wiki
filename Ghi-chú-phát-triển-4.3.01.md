@@ -1,3 +1,9 @@
+### Cho phép thanh toán bằng quy đổi
+
+```sql
+INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'wallet', 'allow_exchange_pay', '1');
+```
+
 ### Cập nhật phần tỷ giá
 
 ```sql
