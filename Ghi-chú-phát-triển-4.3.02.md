@@ -1,4 +1,10 @@
-### Thay đổi Enginee của cá bảng dữ liệu 
+### Chức năng phân quyền
+
+```sql
+
+```
+
+### Thay đổi Enginee của các bảng dữ liệu 
 
 ```sql
 ALTER TABLE `nv4_wallet_epay_log` ENGINE = INNODB;
