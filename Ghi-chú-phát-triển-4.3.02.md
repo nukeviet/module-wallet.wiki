@@ -1,6 +1,15 @@
 ### Chức năng phân quyền
 
 ```sql
+CREATE TABLE nv4_wallet_admins (
+    admin_id mediumint(8) NOT NULL,
+    gid smallint(4) NOT NULL,
+    add_time int(11) NOT NULL DEFAULT '0',
+    update_time int(11) NOT NULL DEFAULT '0',
+    PRIMARY KEY (admin_id),
+    KEY gid (gid)
+) ENGINE=INNODB;
+
 CREATE TABLE nv4_wallet_admin_groups (
       gid smallint(4) NOT NULL AUTO_INCREMENT,
       group_title varchar(100) NOT NULL DEFAULT '' COMMENT 'Tên nhóm',
