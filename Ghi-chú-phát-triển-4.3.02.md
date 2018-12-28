@@ -1,7 +1,34 @@
 ### Chức năng phân quyền
 
 ```sql
-
+CREATE TABLE nv4_wallet_admin_groups (
+      gid smallint(4) NOT NULL AUTO_INCREMENT,
+      group_title varchar(100) NOT NULL DEFAULT '' COMMENT 'Tên nhóm',
+      add_time int(11) NOT NULL DEFAULT '0',
+      update_time int(11) NOT NULL DEFAULT '0',
+      is_wallet tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem và cập nhật ví tiền',
+      is_vtransaction tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem giao dịch',
+      is_mtransaction tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem và xử lý giao dịch',
+      is_vorder tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem các đơn hàng kết nối',
+      is_morder tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem và xử lý các đơn hàng kết nối',
+      is_exchange tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền quản lý tỷ giá',
+      is_money tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền quản lý tiền tệ',
+      is_payport tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền quản lý các cổng thanh toán',
+      is_configmod tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền thiết lập cấu hình module',
+      is_viewstats tinyint(1) NOT NULL DEFAULT '0' COMMENT 'Quyền xem thống kê',
+      PRIMARY KEY (gid),
+      UNIQUE KEY group_title (group_title),
+      KEY is_wallet (is_wallet),
+      KEY is_vtransaction (is_vtransaction),
+      KEY is_mtransaction (is_mtransaction),
+      KEY is_vorder (is_vorder),
+      KEY is_morder (is_morder),
+      KEY is_exchange (is_exchange),
+      KEY is_money (is_money),
+      KEY is_payport (is_payport),
+      KEY is_configmod (is_configmod),
+      KEY is_viewstats (is_viewstats)
+    ) ENGINE=INNODB;
 ```
 
 ### Thay đổi Enginee của các bảng dữ liệu 
