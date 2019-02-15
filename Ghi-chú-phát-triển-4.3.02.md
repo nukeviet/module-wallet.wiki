@@ -1,3 +1,9 @@
+### Cấu hình thời gian hết hạn giao dịch
+
+```sql
+INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'wallet', 'transaction_expiration_time', '0');
+```
+
 ### Chức năng phân quyền
 
 ```sql
