@@ -2,6 +2,7 @@
 
 ```sql
 INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'wallet', 'transaction_expiration_time', '0');
+ALTER TABLE `nv4_wallet_transaction` ADD `is_expired` TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' COMMENT '0: Chưa hết hạn, 1: Hết hạn' AFTER `tokenkey`, ADD INDEX `is_expired` (`is_expired`);
 ```
 
 ### Chức năng phân quyền
