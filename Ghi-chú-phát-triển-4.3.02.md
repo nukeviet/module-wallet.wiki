@@ -1,3 +1,9 @@
+### Thông báo có giao dịch mới đến kế toán
+
+```sql
+INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'wallet', 'accountants_emails', '');
+```
+
 ### Cấu hình thời gian hết hạn giao dịch
 
 ```sql
