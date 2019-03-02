@@ -2,6 +2,8 @@
 
 ```sql
 INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'wallet', 'accountants_emails', '');
+
+ALTER TABLE `nv4_wallet_payment` ADD `active_completed_email` TINYINT(1) NOT NULL DEFAULT '0' COMMENT 'Kích hoạt gửi email thông báo các giao dịch chưa hoàn thành' AFTER `allowedoptionalmoney`, ADD `active_incomplete_email` TINYINT(1) NOT NULL DEFAULT '0' COMMENT 'Kích hoạt gửi email thông báo các giao dịch đã hoàn thành' AFTER `active_completed_email`;
 ```
 
 ### Cấu hình thời gian hết hạn giao dịch
