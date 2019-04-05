@@ -10,3 +10,6 @@ $wallet = new nukeviet_wallet();
 * [[ Thực hiện thanh toán đơn hàng | Thực-hiện-thanh-toán-đơn-hàng ]]
 * [[ Kiểm tra trạng thái thanh toán | Kiểm-tra-trạng-thái-thanh-toán ]]
 
+### Cập nhật chủ động các đơn hàng của module kết nối
+
+Xem hướng dẫn [[ Cập nhật chủ động các đơn hàng của module kết nối | Cập-nhật-chủ-động-các-đơn-hàng-của-module-kết-nối ]]
