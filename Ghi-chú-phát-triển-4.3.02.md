@@ -1,3 +1,21 @@
+### Ghi log IPN
+
+```sql
+CREATE TABLE IF NOT EXISTS nv4_wallet_ipn_logs (
+      id int(11) NOT NULL AUTO_INCREMENT,
+      userid int(11) NOT NULL DEFAULT '0' COMMENT 'ID thành viên nếu có',
+      log_ip varchar(64) NOT NULL DEFAULT '' COMMENT 'Địa chỉ IP',
+      log_data mediumtext NULL DEFAULT NULL COMMENT 'Dữ liệu dạng json_encode',
+      request_method varchar(20) NOT NULL DEFAULT '' COMMENT 'Loại truy vấn',
+      request_time int(11) unsigned NOT NULL DEFAULT '0' COMMENT 'Thời gian log',
+      PRIMARY KEY (id),
+      KEY userid (userid),
+      KEY log_ip (log_ip),
+      KEY request_method (request_method),
+      KEY request_time (request_time)
+    ) ENGINE=INNODB;
+```
+
 ### Thông báo có giao dịch mới đến kế toán
 
 ```sql
