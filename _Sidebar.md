@@ -1,5 +1,7 @@
 **Cài đặt & Sử dụng**
 
+- [Hướng dẫn cấu hình cổng thanh toán SePay](Hướng-dẫn-cấu-hình-cổng-thanh-toán-SePay)
+
 **Tích hợp ví tiền**
 
 * [[ Tổng quan | Tổng-quan-về-tích-hợp-ví-tiền ]]
