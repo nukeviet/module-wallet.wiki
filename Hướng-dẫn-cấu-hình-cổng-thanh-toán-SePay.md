@@ -16,4 +16,5 @@
     - IP SePay > Nhập IP của bên SePay sẽ bắn webhook sang website của bạn. Bạn có thể liên hệ SePay để lấy danh sách các IP. Nếu bạn không nhập thì hệ thống sẽ chấp nhận mọi IP.
     - Mã bí mật > Nhập mã API Key bạn đã cấu hình ở bước số 2
     - Lưu ý: Các bước trên bạn cần phải nhập đầy đủ và đúng thứ tự nếu có nhiều hơn một số tài khoản nhận chuyển khoản.
+5. Upload file sepay-webhooks.php vào thư mục gốc của website, ngang hàng với index.php
 4. Truy cập cấu hình > Thiết lập an ninh > Cấu hình CSP nhập thêm `api.vietqr.io` vào mục `img-src`
